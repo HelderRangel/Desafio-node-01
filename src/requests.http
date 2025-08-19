@@ -1,0 +1,26 @@
+### Criar uma task
+POST http://localhost:3333/tasks
+Content-Type: application/json
+
+{
+  "title": "Estudar",
+  "description": "Node puro"
+}
+
+### Listar todas as tasks
+GET http://localhost:3333/tasks
+
+### Atualizar uma task (troca o ID abaixo pelo que veio no POST)
+PUT http://localhost:3333/tasks/{{id_da_task}}
+Content-Type: application/json
+
+{
+  "title": "Estudar Node",
+  "description": "Agora com foco"
+}
+
+### Marcar como completa
+PATCH http://localhost:3333/tasks/{{id_da_task}}/complete
+
+### Deletar uma task
+DELETE http://localhost:3333/tasks/{{id_da_task}}

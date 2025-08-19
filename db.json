@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "id": "6fcc5b43-6e15-467e-b058-17c203bafeb6",
+      "title": "Estudar Node",
+      "description": "CRUD com Node puro",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:21:55.010Z",
+      "updated_at": "2025-08-19T00:21:55.010Z"
+    },
+    {
+      "id": "957488a3-0104-40e1-9ee8-fe41e5941365",
+      "title": "Ler Docs",
+      "description": "Streams e readline",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:21:55.011Z",
+      "updated_at": "2025-08-19T00:21:55.011Z"
+    },
+    {
+      "id": "ea84a0a5-ac15-4dd8-b846-428a7b174680",
+      "title": "Praticar",
+      "description": "PUT/PATCH/DELETE",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:21:55.011Z",
+      "updated_at": "2025-08-19T00:21:55.011Z"
+    },
+    {
+      "id": "f20223e6-5bda-4391-af1b-68aec6227d51",
+      "title": "Estudar Node",
+      "description": "CRUD com Node puro",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:24:39.470Z",
+      "updated_at": "2025-08-19T00:24:39.470Z"
+    },
+    {
+      "id": "c577c423-c93f-4054-bf64-035106926b07",
+      "title": "Ler Docs",
+      "description": "Streams e readline",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:24:39.471Z",
+      "updated_at": "2025-08-19T00:24:39.471Z"
+    },
+    {
+      "id": "a836a9dd-50cc-4009-9b36-92c35771bedd",
+      "title": "Praticar",
+      "description": "PUT/PATCH/DELETE",
+      "completed_at": null,
+      "created_at": "2025-08-19T00:24:39.471Z",
+      "updated_at": "2025-08-19T00:24:39.471Z"
+    }
+  ]
+}
